@@ -1,0 +1,39 @@
+---
+title: Rapport d'analyse statistique
+lang: fr
+format:
+  hebstr-doc-html:
+    output-file: index.html
+    toc: false
+    number-sections: false
+  gfm:
+    output-file: README.md
+    wrap: none
+---
+
+<!-- index.html and README.md are generated from README.qmd by qmd-postrender.R: edit README.qmd -->
+
+```{r}
+#| include: false
+
+source(here::here("lib/out_helpers.R"))
+
+docs <- list_deliverables(c(
+  "rapport-stat.html" = "version pour lecture seule",
+  "rapport-stat.docx" = "version pour édition",
+  "tables.docx" = "liste des tables pour manuscrit",
+  "figures.docx" = "liste des figures pour manuscrit"
+))
+```
+
+::: callout-important
+# Dernière révision : `r docs$revision`
+:::
+
+## Livrables
+
+`r docs$items`
+
+## Emplacement des fichiers
+
+{{< filetree >}}

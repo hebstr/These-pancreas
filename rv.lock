@@ -1099,7 +1099,7 @@ dependencies = [
 [[packages]]
 name = "hebstr"
 version = "0.0.0.9000"
-source = { git = "https://github.com/hebstr/hebstr", sha = "2cdc0b417ca3bec20669fd89109b6a9f424269fb", branch = "main" }
+source = { git = "https://github.com/hebstr/hebstr", sha = "a82444f258d4a42ba161d8869c63be27f6cdc471", branch = "main" }
 force_source = true
 dependencies = [
     "aod",
@@ -1126,7 +1126,7 @@ dependencies = [
     "labelled",
     "lifecycle",
     "lubridate",
-    "magick",
+    { name = "magick", requirement = "(>= 2.5.0)" },
     "magrittr",
     "officer",
     "openxlsx2",
@@ -1837,7 +1837,7 @@ dependencies = [
 
 [[packages]]
 name = "readxl"
-version = "1.5.0"
+version = "1.5.0.1"
 source = { repository = "https://packagemanager.posit.co/cran/__linux__/noble/latest" }
 force_source = false
 dependencies = [
@@ -2016,7 +2016,7 @@ dependencies = [
 
 [[packages]]
 name = "selectr"
-version = "0.6-0"
+version = "0.7-0"
 source = { repository = "https://packagemanager.posit.co/cran/__linux__/noble/latest" }
 force_source = false
 dependencies = [
@@ -2237,7 +2237,7 @@ dependencies = [
 
 [[packages]]
 name = "tinytex"
-version = "0.60"
+version = "0.61"
 source = { repository = "https://packagemanager.posit.co/cran/__linux__/noble/latest" }
 force_source = false
 dependencies = [
@@ -2358,7 +2358,7 @@ dependencies = []
 
 [[packages]]
 name = "xfun"
-version = "0.60"
+version = "0.61"
 source = { repository = "https://packagemanager.posit.co/cran/__linux__/noble/latest" }
 force_source = false
 dependencies = []

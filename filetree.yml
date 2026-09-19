@@ -1,0 +1,9 @@
+filetree:
+  mode: dynamic
+  depth: 0
+  paths:
+    docs: "le rapport en HTML et en Word, et les tableaux réunis dans un fichier Word"
+    output: "un dossier par tableau et par figure : image, page web, version Word"
+  exclude:
+    - "^[^do]"
+    - "^docs/output"

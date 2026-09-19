@@ -27,3 +27,12 @@ nojekyll <- fs::path(output_dir, ".nojekyll")
 if (!at_root && fs::file_exists(nojekyll)) {
   fs::file_delete(nojekyll)
 }
+
+readme <- fs::path(project_dir, "README.qmd")
+status <- system2("quarto", c("render", shQuote(readme)))
+
+if (status != 0) {
+  cli::cli_abort(
+    "{.code quarto render} failed on {.file {readme}}, so {.file index.html} and {.file README.md} are stale."
+  )
+}

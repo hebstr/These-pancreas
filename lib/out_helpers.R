@@ -454,6 +454,31 @@ export_figures <- \(
     map(\(x) str_replace_all(as.character(x), "\\\\(.)", "\\1"))
 }
 
+list_deliverables <- \(descriptions, config = here::here("_quarto.yml")) {
+  dated <- "^\\d{4}-\\d{2}-\\d{2}_"
+  output_dir <- yaml12::read_yaml(config)$project$`output-dir` %||% "."
+
+  files <- fs::path_file(fs::dir_ls(here::here(output_dir), type = "file"))
+  files <- files[grepl(paste0(dated, "[A-Za-z0-9-]+\\.[a-z]+$"), files)]
+
+  if (length(files) == 0) {
+    cli::cli_abort("{.file {output_dir}} holds no dated deliverable to list.")
+  }
+
+  suffix <- sub(dated, "", files)
+  files <- files[order(match(suffix, names(descriptions)), files)]
+  suffix <- sub(dated, "", files)
+
+  items <- sprintf("- [**`%s`**](%s/%s)", files, output_dir, files)
+  known <- suffix %in% names(descriptions)
+  items[known] <- paste(items[known], ":", descriptions[suffix[known]])
+
+  list(
+    revision = max(substr(files, 1, 10)),
+    items = paste(items, collapse = "\n")
+  )
+}
+
 .report_qmd <- \(config = here::here("_quarto.yml")) {
   render <- yaml12::read_yaml(config)$project$render
 
