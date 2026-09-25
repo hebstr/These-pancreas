@@ -1,9 +1,28 @@
 filetree:
   mode: dynamic
-  depth: 0
+  depth: 1
   paths:
-    docs: "le rapport en HTML et en Word, et les tableaux réunis dans un fichier Word"
-    output: "un dossier par tableau et par figure : image, page web, version Word"
+    docs/*_rapport-stat.html: "Rapport complet au format HTML, pour la lecture."
+    docs/*_rapport-stat.docx: "Rapport complet au format Word, pour l'édition."
+    docs/*_tables.docx: "Tableaux du rapport réunis dans un fichier Word, pour le manuscrit."
+    docs/*_figures.docx: "Figures du rapport réunies dans un fichier Word, pour le manuscrit."
+    output/fig-flowchart: "Flowchart de sélection des patients."
+    output/fig-flowchart-screening: "Variante du flowchart incluant l'étape de présélection des dossiers, non affichée dans le rapport."
+    output/fig-follow: "Recul de suivi selon le protocole de chimiothérapie."
+    output/fig-outcome: "Distribution du nombre de cures reçues, par phase et selon le protocole de chimiothérapie."
+    output/fig-surv-strata: "Courbes de survie globale et sans récidive selon le protocole de chimiothérapie."
+    output/fig-surv-total: "Courbes de survie globale et sans récidive dans la population totale."
+    output/tbl-baseline: "Caractéristiques des patients à l'inclusion."
+    output/tbl-coxph: "Modèles de Cox des facteurs associés à la survie globale et à la survie sans récidive."
+    output/tbl-event: "Décès et récidives observés, globalement et selon le protocole de chimiothérapie."
+    output/tbl-outcome: "Nombre de cures reçues, critère de jugement principal."
+    output/tbl-pois: "Facteurs associés au nombre total de cures reçues."
+    output/tbl-surv: "Estimations de la survie globale et de la survie sans récidive."
+    output/tbl-tox: "Toxicité chimio-induite de grade III-IV."
+    output/tbl-ttt: "Doses reçues et adaptations de doses."
+    output/tbl-tumor: "Caractéristiques tumorales, prise en charge chirurgicale et récidive."
+    output/var-dict: "Dictionnaire des variables : nom, libellé, type et modalités."
+    output/var-distrib: "Distribution des variables avant et après recodage."
   exclude:
     - "^[^do]"
     - "^docs/output"

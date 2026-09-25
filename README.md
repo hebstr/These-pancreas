@@ -18,9 +18,9 @@
 
 <div class="filetree">
 
-- docs/ *le rapport en HTML et en Word, et les tableaux réunis dans un fichier Word*
+- docs/
   - …
-- output/ *un dossier par tableau et par figure : image, page web, version Word*
+- output/
   - …
 
 </div>
