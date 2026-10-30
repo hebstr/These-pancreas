@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="fr" xml:lang="fr"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -2794,7 +2794,7 @@ src: url(data:font/woff2;base64,d09GMk9UVE8AAbpsAAkAAAAEzT4AAbokA4ADAAAAAAAAAAAA
 <h3 data-number="1.5.2" data-anchor-id="analyse-du-critère-de-jugement-principal"><span class="header-section-number">1.5.2</span> Analyse du critère de jugement principal</h3>
 <p>Le nombre total de cures de chimiothérapie reçues a été analysé sous sa forme brute de comptage, sans dichotomisation. Ce comptage a d’abord été modélisé par une régression de Poisson, dont l’hypothèse d’équidispersion a été vérifiée par un test de dispersion de Pearson. Il était convenu de retenir la famille quasi-Poisson pour l’ensemble des estimations rapportées dès lors que le facteur de dispersion estimé était supérieur à 1, sans conditionner ce choix à la significativité du test. Ce correctif laisse les estimations ponctuelles inchangées et n’agit que sur leur précision, corrigée du facteur de dispersion (modèle conservateur).</p>
 <p>Chaque variable a été analysée séparément dans un modèle univariable, puis les variables retenues a priori ont été incluses dans un modèle ajusté (analyse multivariable). Les coefficients ont été présentés après passage à l’exponentielle, sous forme de rapports du nombre moyen de cures, accompagnés de leur intervalle de confiance à 95 %.</p>
-<p>L’absence de colinéarité entre les variables du modèle ajusté a été vérifiée par le facteur d’inflation de la variance (VIF). La présence d’observations influentes a été recherchée par les distances de Cook, au seuil de 0,79.</p>
+<p>L’absence de colinéarité entre les variables du modèle ajusté a été vérifiée par le facteur d’inflation de la variance (VIF). La présence d’observations influentes a été recherchée par les distances de Cook, au seuil de 0,93.</p>
 </section>
 <section id="analyses-de-survie" class="level3" data-number="1.5.3">
 <h3 data-number="1.5.3" data-anchor-id="analyses-de-survie"><span class="header-section-number">1.5.3</span> Analyses de survie</h3>
@@ -2829,7 +2829,7 @@ src: url(data:font/woff2;base64,d09GMk9UVE8AAbpsAAkAAAAEzT4AAbokA4ADAAAAAAAAAAAA
 </section>
 <section id="environnement-logiciel" class="level3" data-number="1.5.6">
 <h3 data-number="1.5.6" data-anchor-id="environnement-logiciel"><span class="header-section-number">1.5.6</span> Environnement logiciel</h3>
-<p>Les analyses statistiques ont été réalisées avec le langage R version 4.6.1 (2026-06-24). Les estimations de survie et les modèles de Cox ont été obtenus avec <em>survival</em> (version 3.8.6). Les modèles de comptage ont été obtenus avec <em>stats::glm</em> (familles Poisson et quasi-Poisson), et leurs diagnostics avec <em>performance</em> (version 0.18.2). Les p-valeurs globales par variable ont été obtenues avec <em>car</em> (version 3.1.5).</p>
+<p>Les analyses statistiques ont été réalisées avec le langage R version 4.6.1 (2026-06-24). Les estimations de survie et les modèles de Cox ont été obtenus avec <em>survival</em> (version 3.8.6). Les modèles de comptage ont été obtenus avec <em>stats::glm</em> (familles Poisson et quasi-Poisson), et leurs diagnostics avec <em>performance</em> (version 0.19.0). Les p-valeurs globales par variable ont été obtenues avec <em>car</em> (version 3.1.5).</p>
 </section>
 </section>
 </section>
@@ -3306,10 +3306,10 @@ background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
 text-transform: inherit;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 border-left-style: none;
@@ -3327,10 +3327,10 @@ color: #333333;
 background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 vertical-align: middle;
@@ -3554,7 +3554,7 @@ height: 0px !important;
       <th class="gt_col_heading gt_columns_bottom_border gt_left" rowspan="2" colspan="1" scope="col" id="label"><span data-qmd-base64="KipWYXJpYWJsZSoq"><span class="gt_from_md"><strong>Variable</strong></span></span></th>
       <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="2" colspan="1" scope="col" id="dm"><span data-qmd-base64="KipETSoq"><span class="gt_from_md"><strong>DM</strong></span></span></th>
       <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="2" colspan="1" scope="col" id="stat_0"><span data-qmd-base64="KipUb3RhbDxicj4oTj0xMDMpKio="><span class="gt_from_md"><strong>Total<br>(N=103)</strong></span></span></th>
-      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="2" scope="colgroup" id="level 1; stat_1">
+      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="2" scope="colgroup" id="level-1;-stat_1">
         <div class="gt_column_spanner"><span data-qmd-base64="KipQcm90b2NvbGUgZGUgY2hpbWlvdGjDqXJhcGllKio="><span class="gt_from_md"><strong>Protocole de chimiothérapie</strong></span></span></div>
       </th>
       <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="2" colspan="1" scope="col" id="p.value"><span data-qmd-base64="KipwKio="><span class="gt_from_md"><strong>p</strong></span></span></th>
@@ -3955,10 +3955,10 @@ background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
 text-transform: inherit;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 border-left-style: none;
@@ -3976,10 +3976,10 @@ color: #333333;
 background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 vertical-align: middle;
@@ -4203,7 +4203,7 @@ height: 0px !important;
       <th class="gt_col_heading gt_columns_bottom_border gt_left" rowspan="2" colspan="1" scope="col" id="label"><span data-qmd-base64="KipWYXJpYWJsZSoq"><span class="gt_from_md"><strong>Variable</strong></span></span></th>
       <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="2" colspan="1" scope="col" id="dm"><span data-qmd-base64="KipETSoq"><span class="gt_from_md"><strong>DM</strong></span></span></th>
       <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="2" colspan="1" scope="col" id="stat_0"><span data-qmd-base64="KipUb3RhbDxicj4oTj0xMDMpKio="><span class="gt_from_md"><strong>Total<br>(N=103)</strong></span></span></th>
-      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="2" scope="colgroup" id="level 1; stat_1">
+      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="2" scope="colgroup" id="level-1;-stat_1">
         <div class="gt_column_spanner"><span data-qmd-base64="KipQcm90b2NvbGUgZGUgY2hpbWlvdGjDqXJhcGllKio="><span class="gt_from_md"><strong>Protocole de chimiothérapie</strong></span></span></div>
       </th>
       <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="2" colspan="1" scope="col" id="p.value"><span data-qmd-base64="KipwKio="><span class="gt_from_md"><strong>p</strong></span></span></th>
@@ -4620,10 +4620,10 @@ background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
 text-transform: inherit;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 border-left-style: none;
@@ -4641,10 +4641,10 @@ color: #333333;
 background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 vertical-align: middle;
@@ -4867,7 +4867,7 @@ height: 0px !important;
     <tr class="gt_col_headings gt_spanner_row">
       <th class="gt_col_heading gt_columns_bottom_border gt_left" rowspan="2" colspan="1" scope="col" id="label"><span data-qmd-base64="KipWYXJpYWJsZSoq"><span class="gt_from_md"><strong>Variable</strong></span></span></th>
       <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="2" colspan="1" scope="col" id="stat_0"><span data-qmd-base64="KipUb3RhbDxicj4oTj0xMDMpKio="><span class="gt_from_md"><strong>Total<br>(N=103)</strong></span></span></th>
-      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="2" scope="colgroup" id="level 1; stat_1">
+      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="2" scope="colgroup" id="level-1;-stat_1">
         <div class="gt_column_spanner"><span data-qmd-base64="KipQcm90b2NvbGUgZGUgY2hpbWlvdGjDqXJhcGllKio="><span class="gt_from_md"><strong>Protocole de chimiothérapie</strong></span></span></div>
       </th>
     </tr>
@@ -5230,10 +5230,10 @@ background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
 text-transform: inherit;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 border-left-style: none;
@@ -5251,10 +5251,10 @@ color: #333333;
 background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 vertical-align: middle;
@@ -5478,7 +5478,7 @@ height: 0px !important;
       <th class="gt_col_heading gt_columns_bottom_border gt_left" rowspan="2" colspan="1" scope="col" id="label"><span data-qmd-base64="KipWYXJpYWJsZSoq"><span class="gt_from_md"><strong>Variable</strong></span></span></th>
       <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="2" colspan="1" scope="col" id="dm"><span data-qmd-base64="KipETSoq"><span class="gt_from_md"><strong>DM</strong></span></span></th>
       <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="2" colspan="1" scope="col" id="stat_0"><span data-qmd-base64="KipUb3RhbDxicj4oTj0xMDApKio="><span class="gt_from_md"><strong>Total<br>(N=100)</strong></span></span></th>
-      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="2" scope="colgroup" id="level 1; stat_1">
+      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="2" scope="colgroup" id="level-1;-stat_1">
         <div class="gt_column_spanner"><span data-qmd-base64="KipQcm90b2NvbGUgZGUgY2hpbWlvdGjDqXJhcGllKio="><span class="gt_from_md"><strong>Protocole de chimiothérapie</strong></span></span></div>
       </th>
       <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="2" colspan="1" scope="col" id="p.value"><span data-qmd-base64="KipwKio="><span class="gt_from_md"><strong>p</strong></span></span></th>
@@ -5787,10 +5787,10 @@ background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
 text-transform: inherit;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 border-left-style: none;
@@ -5808,10 +5808,10 @@ color: #333333;
 background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 vertical-align: middle;
@@ -6035,7 +6035,7 @@ height: 0px !important;
       <th class="gt_col_heading gt_columns_bottom_border gt_left" rowspan="2" colspan="1" scope="col" id="label"><span data-qmd-base64="KipWYXJpYWJsZSoq"><span class="gt_from_md"><strong>Variable</strong></span></span></th>
       <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="2" colspan="1" scope="col" id="dm"><span data-qmd-base64="KipETSoq"><span class="gt_from_md"><strong>DM</strong></span></span></th>
       <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="2" colspan="1" scope="col" id="stat_0"><span data-qmd-base64="KipUb3RhbDxicj4oTj0xMDApKio="><span class="gt_from_md"><strong>Total<br>(N=100)</strong></span></span></th>
-      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="2" scope="colgroup" id="level 1; stat_1">
+      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="2" scope="colgroup" id="level-1;-stat_1">
         <div class="gt_column_spanner"><span data-qmd-base64="KipQcm90b2NvbGUgZGUgY2hpbWlvdGjDqXJhcGllKio="><span class="gt_from_md"><strong>Protocole de chimiothérapie</strong></span></span></div>
       </th>
       <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="2" colspan="1" scope="col" id="p.value"><span data-qmd-base64="KipwKio="><span class="gt_from_md"><strong>p</strong></span></span></th>
@@ -6424,10 +6424,10 @@ background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
 text-transform: inherit;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 border-left-style: none;
@@ -6445,10 +6445,10 @@ color: #333333;
 background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 vertical-align: middle;
@@ -6670,10 +6670,10 @@ height: 0px !important;
   <thead>
     <tr class="gt_col_headings gt_spanner_row">
       <th class="gt_col_heading gt_columns_bottom_border gt_left" rowspan="2" colspan="1" scope="col" id="label"><span data-qmd-base64="KipWYXJpYWJsZSoq"><span class="gt_from_md"><strong>Variable</strong></span></span></th>
-      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="3" scope="colgroup" id="level 1; stat_n_1">
+      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="3" scope="colgroup" id="level-1;-stat_n_1">
         <div class="gt_column_spanner"><span data-qmd-base64="KipBbmFseXNlIHVuaXZhcmlhYmxlKio="><span class="gt_from_md"><strong>Analyse univariable</strong></span></span></div>
       </th>
-      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="3" scope="colgroup" id="level 1; stat_n_2">
+      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="3" scope="colgroup" id="level-1;-stat_n_2">
         <div class="gt_column_spanner"><span data-qmd-base64="KipBbmFseXNlIG11bHRpdmFyaWFibGUqKg=="><span class="gt_from_md"><strong>Analyse multivariable</strong></span></span></div>
       </th>
     </tr>
@@ -7098,10 +7098,10 @@ background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
 text-transform: inherit;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 border-left-style: none;
@@ -7119,10 +7119,10 @@ color: #333333;
 background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 vertical-align: middle;
@@ -7560,10 +7560,10 @@ background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
 text-transform: inherit;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 border-left-style: none;
@@ -7581,10 +7581,10 @@ color: #333333;
 background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 vertical-align: middle;
@@ -7807,7 +7807,7 @@ height: 0px !important;
     <tr class="gt_col_headings gt_spanner_row">
       <th class="gt_col_heading gt_columns_bottom_border gt_left" rowspan="2" colspan="1" scope="col" id="label"><span data-qmd-base64="KipWYXJpYWJsZSoq"><span class="gt_from_md"><strong>Variable</strong></span></span></th>
       <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="2" colspan="1" scope="col" id="stat_0"><span data-qmd-base64="KipUb3RhbDxicj4oTj0xMDMpKio="><span class="gt_from_md"><strong>Total<br>(N=103)</strong></span></span></th>
-      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="2" scope="colgroup" id="level 1; stat_1">
+      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="2" scope="colgroup" id="level-1;-stat_1">
         <div class="gt_column_spanner"><span data-qmd-base64="KipQcm90b2NvbGUgZGUgY2hpbWlvdGjDqXJhcGllKio="><span class="gt_from_md"><strong>Protocole de chimiothérapie</strong></span></span></div>
       </th>
     </tr>
@@ -8072,10 +8072,10 @@ background-color: rgba(255, 255, 255, 0);
 font-size: 100%;
 font-weight: initial;
 text-transform: inherit;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 border-left-style: none;
@@ -8093,10 +8093,10 @@ color: #333333;
 background-color: rgba(255, 255, 255, 0);
 font-size: 100%;
 font-weight: initial;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 vertical-align: middle;
@@ -8318,7 +8318,7 @@ height: 0px !important;
   <thead>
     <tr class="gt_col_headings gt_spanner_row">
       <th class="gt_col_heading gt_columns_bottom_border gt_left" rowspan="2" colspan="1" scope="col" id="label"><span data-qmd-base64="KipDYXJhY3TDqXJpc3RpcXVlKio="><span class="gt_from_md"><strong>Caractéristique</strong></span></span></th>
-      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="4" scope="colgroup" id="level 1; stat_1">
+      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="4" scope="colgroup" id="level-1;-stat_1">
         <div class="gt_column_spanner"><span data-qmd-base64="KipQcm9iYWJpbGl0w6kgZGUgc3VydmllIGdsb2JhbGUsICUgW0lDOTUlXSoq"><span class="gt_from_md"><strong>Probabilité de survie globale, % [IC95%]</strong></span></span></div>
       </th>
       <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="2" colspan="1" scope="col" id="p.value"><span data-qmd-base64="KipwKio="><span class="gt_from_md"><strong>p</strong></span></span><span class="gt_footnote_marks gt_asterisk" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>*</sup></span></th>
@@ -8952,10 +8952,10 @@ background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
 text-transform: inherit;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 border-left-style: none;
@@ -8973,10 +8973,10 @@ color: #333333;
 background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 vertical-align: middle;
@@ -9198,10 +9198,10 @@ height: 0px !important;
   <thead>
     <tr class="gt_col_headings gt_spanner_row">
       <th class="gt_col_heading gt_columns_bottom_border gt_left" rowspan="2" colspan="1" scope="col" id="label"><span data-qmd-base64="KipWYXJpYWJsZSoq"><span class="gt_from_md"><strong>Variable</strong></span></span></th>
-      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="3" scope="colgroup" id="level 1; stat_n_1">
+      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="3" scope="colgroup" id="level-1;-stat_n_1">
         <div class="gt_column_spanner"><span data-qmd-base64="KipBbmFseXNlIHVuaXZhcmlhYmxlKio="><span class="gt_from_md"><strong>Analyse univariable</strong></span></span></div>
       </th>
-      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="3" scope="colgroup" id="level 1; stat_n_2">
+      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="3" scope="colgroup" id="level-1;-stat_n_2">
         <div class="gt_column_spanner"><span data-qmd-base64="KipBbmFseXNlIG11bHRpdmFyaWFibGUqKg=="><span class="gt_from_md"><strong>Analyse multivariable</strong></span></span></div>
       </th>
     </tr>
@@ -9557,10 +9557,10 @@ background-color: rgba(255, 255, 255, 0);
 font-size: 100%;
 font-weight: initial;
 text-transform: inherit;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 border-left-style: none;
@@ -9578,10 +9578,10 @@ color: #333333;
 background-color: rgba(255, 255, 255, 0);
 font-size: 100%;
 font-weight: initial;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 vertical-align: middle;
@@ -9803,7 +9803,7 @@ height: 0px !important;
   <thead>
     <tr class="gt_col_headings gt_spanner_row">
       <th class="gt_col_heading gt_columns_bottom_border gt_left" rowspan="2" colspan="1" scope="col" id="label"><span data-qmd-base64="KipDYXJhY3TDqXJpc3RpcXVlKio="><span class="gt_from_md"><strong>Caractéristique</strong></span></span></th>
-      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="4" scope="colgroup" id="level 1; stat_1">
+      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="4" scope="colgroup" id="level-1;-stat_1">
         <div class="gt_column_spanner"><span data-qmd-base64="KipQcm9iYWJpbGl0w6kgZGUgc3VydmllIHNhbnMgcsOpY2lkaXZlLCAlIFtJQzk1JV0qKg=="><span class="gt_from_md"><strong>Probabilité de survie sans récidive, % [IC95%]</strong></span></span></div>
       </th>
       <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="2" colspan="1" scope="col" id="p.value"><span data-qmd-base64="KipwKio="><span class="gt_from_md"><strong>p</strong></span></span><span class="gt_footnote_marks gt_asterisk" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>*</sup></span></th>
@@ -10437,10 +10437,10 @@ background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
 text-transform: inherit;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 border-left-style: none;
@@ -10458,10 +10458,10 @@ color: #333333;
 background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 vertical-align: middle;
@@ -10683,10 +10683,10 @@ height: 0px !important;
   <thead>
     <tr class="gt_col_headings gt_spanner_row">
       <th class="gt_col_heading gt_columns_bottom_border gt_left" rowspan="2" colspan="1" scope="col" id="label"><span data-qmd-base64="KipWYXJpYWJsZSoq"><span class="gt_from_md"><strong>Variable</strong></span></span></th>
-      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="3" scope="colgroup" id="level 1; stat_n_1">
+      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="3" scope="colgroup" id="level-1;-stat_n_1">
         <div class="gt_column_spanner"><span data-qmd-base64="KipBbmFseXNlIHVuaXZhcmlhYmxlKio="><span class="gt_from_md"><strong>Analyse univariable</strong></span></span></div>
       </th>
-      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="3" scope="colgroup" id="level 1; stat_n_2">
+      <th class="gt_center gt_columns_top_border gt_column_spanner_outer" rowspan="1" colspan="3" scope="colgroup" id="level-1;-stat_n_2">
         <div class="gt_column_spanner"><span data-qmd-base64="KipBbmFseXNlIG11bHRpdmFyaWFibGUqKg=="><span class="gt_from_md"><strong>Analyse multivariable</strong></span></span></div>
       </th>
     </tr>
@@ -11004,10 +11004,10 @@ background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
 text-transform: inherit;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 border-left-style: none;
@@ -11025,10 +11025,10 @@ color: #333333;
 background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 vertical-align: middle;
@@ -11289,7 +11289,7 @@ height: 0px !important;
 <p>vif_adj : VIF corrigé du nombre de degrés de liberté de la variable, ce qui le rend comparable d’une variable à l’autre et lui donne l’interprétation directe d’un facteur multiplicatif appliqué à l’erreur standard.</p>
 <p>tolérance : inverse du VIF</p>
 <p>Aucune colinéarité n’était mise en évidence entre les variables du modèle ajusté (VIF ne dépassant pas 1,18).</p>
-<p>Influence des observations détectée par la distance de Cook, qui mesure le déplacement de l’ensemble des coefficients du modèle lorsqu’une observation est retirée. La valeur maximale observée était de 0,127 pour un seuil de 0,79 : aucune observation considérée influente.</p>
+<p>Influence des observations détectée par la distance de Cook, qui mesure le déplacement de l’ensemble des coefficients du modèle lorsqu’une observation est retirée. La valeur maximale observée était de 0,127 pour un seuil de 0,93 : aucune observation considérée influente.</p>
 </section>
 <section id="modèles-de-cox-3" class="level3" data-number="4.2.2">
 <h3 data-number="4.2.2" data-anchor-id="modèles-de-cox-3"><span class="header-section-number">4.2.2</span> Modèles de Cox</h3>
@@ -11456,10 +11456,10 @@ background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
 text-transform: inherit;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 border-left-style: none;
@@ -11477,10 +11477,10 @@ color: #333333;
 background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 vertical-align: middle;
@@ -11896,10 +11896,10 @@ background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
 text-transform: inherit;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 border-left-style: none;
@@ -11917,10 +11917,10 @@ color: #333333;
 background-color: #F0FAFF;
 font-size: 100%;
 font-weight: initial;
-border-top-style: solid;
+border-top-style: none;
 border-top-width: 2px;
 border-top-color: #D3D3D3;
-border-bottom-style: solid;
+border-bottom-style: none;
 border-bottom-width: 2px;
 border-bottom-color: #D3D3D3;
 vertical-align: middle;
@@ -12192,9 +12192,9 @@ height: 0px !important;
 <span id="cb19-8"><a href="#cb19-8" aria-label="8"></a> collate  en_US.UTF-8</span>
 <span id="cb19-9"><a href="#cb19-9" aria-label="9"></a> ctype    en_US.UTF-8</span>
 <span id="cb19-10"><a href="#cb19-10" aria-label="10"></a> tz       Europe/Paris</span>
-<span id="cb19-11"><a href="#cb19-11" aria-label="11"></a> date     2026-09-25</span>
-<span id="cb19-12"><a href="#cb19-12" aria-label="12"></a> pandoc   3.11 @ /usr/bin/ (via rmarkdown)</span>
-<span id="cb19-13"><a href="#cb19-13" aria-label="13"></a> quarto   1.10.18 @ /usr/local/bin/quarto</span>
+<span id="cb19-11"><a href="#cb19-11" aria-label="11"></a> date     2026-10-30</span>
+<span id="cb19-12"><a href="#cb19-12" aria-label="12"></a> pandoc   3.10 @ /usr/share/positron/resources/app/quarto/bin/tools/x86_64/ (via rmarkdown)</span>
+<span id="cb19-13"><a href="#cb19-13" aria-label="13"></a> quarto   1.10.19 @ /usr/local/bin/quarto</span>
 <span id="cb19-14"><a href="#cb19-14" aria-label="14"></a></span>
 <span id="cb19-15"><a href="#cb19-15" aria-label="15"></a>─ Packages ───────────────────────────────────────────────────────────────────</span>
 <span id="cb19-16"><a href="#cb19-16" aria-label="16"></a> package           * version    date (UTC) lib source</span>
@@ -12202,7 +12202,7 @@ height: 0px !important;
 <span id="cb19-18"><a href="#cb19-18" aria-label="18"></a> askpass             1.2.1      2024-10-04 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-19"><a href="#cb19-19" aria-label="19"></a> backports           1.5.1      2026-04-03 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-20"><a href="#cb19-20" aria-label="20"></a> base64enc           0.1-6      2026-02-02 [1] RSPM (R 4.6.0)</span>
-<span id="cb19-21"><a href="#cb19-21" aria-label="21"></a> bayestestR          0.19.0     2026-09-09 [1] RSPM (R 4.6.0)</span>
+<span id="cb19-21"><a href="#cb19-21" aria-label="21"></a> bayestestR          0.20.0     2026-10-16 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-22"><a href="#cb19-22" aria-label="22"></a> broom             * 1.0.13     2026-05-14 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-23"><a href="#cb19-23" aria-label="23"></a> broom.helpers       1.23.0     2026-08-20 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-24"><a href="#cb19-24" aria-label="24"></a> cachem              1.1.0      2024-05-16 [1] RSPM (R 4.6.0)</span>
@@ -12216,17 +12216,17 @@ height: 0px !important;
 <span id="cb19-32"><a href="#cb19-32" aria-label="32"></a> cli                 3.6.6      2026-04-09 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-33"><a href="#cb19-33" aria-label="33"></a> cluster             2.1.8.2    2026-02-05 [2] CRAN (R 4.6.1)</span>
 <span id="cb19-34"><a href="#cb19-34" aria-label="34"></a> codetools           0.2-20     2024-03-31 [2] CRAN (R 4.6.1)</span>
-<span id="cb19-35"><a href="#cb19-35" aria-label="35"></a> colorspace          2.1-3      2026-07-12 [1] RSPM (R 4.6.0)</span>
+<span id="cb19-35"><a href="#cb19-35" aria-label="35"></a> colorspace          2.1-4      2026-10-08 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-36"><a href="#cb19-36" aria-label="36"></a> commonmark          2.0.0      2025-07-07 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-37"><a href="#cb19-37" aria-label="37"></a> conflicted        * 1.2.0      2023-02-01 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-38"><a href="#cb19-38" aria-label="38"></a> data.table          1.18.6.1   2026-08-24 [1] RSPM (R 4.6.0)</span>
-<span id="cb19-39"><a href="#cb19-39" aria-label="39"></a> datawizard          1.4.0      2026-09-10 [1] RSPM (R 4.6.0)</span>
+<span id="cb19-39"><a href="#cb19-39" aria-label="39"></a> datawizard          1.4.1      2026-10-17 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-40"><a href="#cb19-40" aria-label="40"></a> digest              0.6.39     2025-11-19 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-41"><a href="#cb19-41" aria-label="41"></a> dplyr             * 1.2.1      2026-04-03 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-42"><a href="#cb19-42" aria-label="42"></a> evaluate            1.0.5      2025-08-27 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-43"><a href="#cb19-43" aria-label="43"></a> farver              2.1.2      2024-05-13 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-44"><a href="#cb19-44" aria-label="44"></a> fastmap             1.2.0      2024-05-15 [1] RSPM (R 4.6.0)</span>
-<span id="cb19-45"><a href="#cb19-45" aria-label="45"></a> flextable           0.10.1     2026-09-10 [1] RSPM (R 4.6.0)</span>
+<span id="cb19-45"><a href="#cb19-45" aria-label="45"></a> flextable           0.10.3     2026-10-14 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-46"><a href="#cb19-46" aria-label="46"></a> fontBitstreamVera   0.1.1      2017-02-01 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-47"><a href="#cb19-47" aria-label="47"></a> fontLiberation      0.1.0      2016-10-15 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-48"><a href="#cb19-48" aria-label="48"></a> fontquiver          0.2.1      2017-02-01 [1] RSPM (R 4.6.0)</span>
@@ -12236,33 +12236,33 @@ height: 0px !important;
 <span id="cb19-52"><a href="#cb19-52" aria-label="52"></a> Formula             1.2-6      2026-08-03 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-53"><a href="#cb19-53" aria-label="53"></a> fs                  2.1.0      2026-04-18 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-54"><a href="#cb19-54" aria-label="54"></a> furrr               0.4.0      2026-03-31 [1] RSPM (R 4.6.0)</span>
-<span id="cb19-55"><a href="#cb19-55" aria-label="55"></a> future              1.75.0     2026-07-20 [1] RSPM (R 4.6.0)</span>
-<span id="cb19-56"><a href="#cb19-56" aria-label="56"></a> gargle              1.6.1      2026-01-29 [1] RSPM (R 4.6.0)</span>
-<span id="cb19-57"><a href="#cb19-57" aria-label="57"></a> gdtools             0.5.1      2026-05-25 [1] RSPM (R 4.6.0)</span>
+<span id="cb19-55"><a href="#cb19-55" aria-label="55"></a> future              1.80.0     2026-10-16 [1] RSPM (R 4.6.0)</span>
+<span id="cb19-56"><a href="#cb19-56" aria-label="56"></a> gargle              1.7.0      2026-10-28 [1] RSPM (R 4.6.0)</span>
+<span id="cb19-57"><a href="#cb19-57" aria-label="57"></a> gdtools             0.5.2      2026-10-15 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-58"><a href="#cb19-58" aria-label="58"></a> generics            0.1.4      2025-05-09 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-59"><a href="#cb19-59" aria-label="59"></a> ggplot2           * 4.0.3      2026-04-22 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-60"><a href="#cb19-60" aria-label="60"></a> ggrepel           * 0.9.8      2026-03-17 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-61"><a href="#cb19-61" aria-label="61"></a> ggsurvfit         * 1.2.1      2026-07-24 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-62"><a href="#cb19-62" aria-label="62"></a> ggtext              0.2.0      2026-08-28 [1] RSPM (R 4.6.0)</span>
-<span id="cb19-63"><a href="#cb19-63" aria-label="63"></a> globals             0.19.1     2026-03-13 [1] RSPM (R 4.6.0)</span>
+<span id="cb19-63"><a href="#cb19-63" aria-label="63"></a> globals             0.20.0     2026-10-11 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-64"><a href="#cb19-64" aria-label="64"></a> glue                1.8.1      2026-04-17 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-65"><a href="#cb19-65" aria-label="65"></a> Gmisc             * 3.4.0      2026-06-20 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-66"><a href="#cb19-66" aria-label="66"></a> googledrive         2.1.2      2025-09-10 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-67"><a href="#cb19-67" aria-label="67"></a> googlesheets4     * 1.1.2      2025-09-03 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-68"><a href="#cb19-68" aria-label="68"></a> gridExtra           2.3.1      2026-06-25 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-69"><a href="#cb19-69" aria-label="69"></a> gridtext            0.1.6      2026-02-19 [1] RSPM (R 4.6.0)</span>
-<span id="cb19-70"><a href="#cb19-70" aria-label="70"></a> gt                  1.3.0      2026-01-22 [1] RSPM (R 4.6.0)</span>
+<span id="cb19-70"><a href="#cb19-70" aria-label="70"></a> gt                  1.4.0      2026-10-15 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-71"><a href="#cb19-71" aria-label="71"></a> gtable              0.3.6      2024-10-25 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-72"><a href="#cb19-72" aria-label="72"></a> gtsummary         * 2.6.1      2026-09-04 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-73"><a href="#cb19-73" aria-label="73"></a> haven               2.5.5      2025-05-30 [1] RSPM (R 4.6.0)</span>
-<span id="cb19-74"><a href="#cb19-74" aria-label="74"></a> hebstr            * 0.0.0.9000 2026-09-19 [1] local</span>
+<span id="cb19-74"><a href="#cb19-74" aria-label="74"></a> hebstr            * 0.0.0.9000 2026-10-30 [1] local</span>
 <span id="cb19-75"><a href="#cb19-75" aria-label="75"></a> here                1.0.2      2025-09-15 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-76"><a href="#cb19-76" aria-label="76"></a> Hmisc               5.3-0      2026-09-06 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-77"><a href="#cb19-77" aria-label="77"></a> hms                 1.1.4      2025-10-17 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-78"><a href="#cb19-78" aria-label="78"></a> htmlTable         * 2.5.0      2026-04-22 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-79"><a href="#cb19-79" aria-label="79"></a> htmltools           0.5.9      2025-12-04 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-80"><a href="#cb19-80" aria-label="80"></a> htmlwidgets         1.6.4      2023-12-06 [1] RSPM (R 4.6.0)</span>
-<span id="cb19-81"><a href="#cb19-81" aria-label="81"></a> insight             1.5.4      2026-09-05 [1] RSPM (R 4.6.0)</span>
+<span id="cb19-81"><a href="#cb19-81" aria-label="81"></a> insight             1.6.1      2026-10-28 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-82"><a href="#cb19-82" aria-label="82"></a> jsonlite            2.0.0      2025-03-27 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-83"><a href="#cb19-83" aria-label="83"></a> knitr               1.52       2026-09-06 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-84"><a href="#cb19-84" aria-label="84"></a> labeling            0.4.3      2023-08-29 [1] RSPM (R 4.6.0)</span>
@@ -12270,23 +12270,23 @@ height: 0px !important;
 <span id="cb19-86"><a href="#cb19-86" aria-label="86"></a> later               1.4.8      2026-03-05 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-87"><a href="#cb19-87" aria-label="87"></a> lattice             0.22-9     2026-02-09 [2] CRAN (R 4.6.1)</span>
 <span id="cb19-88"><a href="#cb19-88" aria-label="88"></a> lifecycle           1.0.5      2026-01-08 [1] RSPM (R 4.6.0)</span>
-<span id="cb19-89"><a href="#cb19-89" aria-label="89"></a> listenv             1.0.0      2026-06-22 [1] RSPM (R 4.6.0)</span>
+<span id="cb19-89"><a href="#cb19-89" aria-label="89"></a> listenv             1.1.0      2026-10-04 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-90"><a href="#cb19-90" aria-label="90"></a> litedown            0.11       2026-08-26 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-91"><a href="#cb19-91" aria-label="91"></a> lubridate         * 1.9.5      2026-02-04 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-92"><a href="#cb19-92" aria-label="92"></a> magick              2.9.1      2026-02-28 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-93"><a href="#cb19-93" aria-label="93"></a> magrittr            2.0.5      2026-04-04 [1] RSPM (R 4.6.0)</span>
-<span id="cb19-94"><a href="#cb19-94" aria-label="94"></a> markdown            2.0        2025-03-23 [1] RSPM (R 4.6.0)</span>
+<span id="cb19-94"><a href="#cb19-94" aria-label="94"></a> markdown            2.1        2026-10-27 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-95"><a href="#cb19-95" aria-label="95"></a> Matrix              1.7-5      2026-03-21 [2] CRAN (R 4.6.1)</span>
 <span id="cb19-96"><a href="#cb19-96" aria-label="96"></a> memoise             2.0.1      2021-11-26 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-97"><a href="#cb19-97" aria-label="97"></a> nnet                7.3-20     2025-01-01 [2] CRAN (R 4.6.1)</span>
-<span id="cb19-98"><a href="#cb19-98" aria-label="98"></a> officer             0.7.6      2026-07-16 [1] RSPM (R 4.6.0)</span>
+<span id="cb19-98"><a href="#cb19-98" aria-label="98"></a> officer             0.7.7      2026-10-14 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-99"><a href="#cb19-99" aria-label="99"></a> openssl             2.4.2      2026-06-09 [1] RSPM (R 4.6.0)</span>
-<span id="cb19-100"><a href="#cb19-100" aria-label="100"></a> openxlsx2           1.29       2026-08-20 [1] RSPM (R 4.6.0)</span>
+<span id="cb19-100"><a href="#cb19-100" aria-label="100"></a> openxlsx2           1.30       2026-10-11 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-101"><a href="#cb19-101" aria-label="101"></a> otel                0.2.0      2025-08-29 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-102"><a href="#cb19-102" aria-label="102"></a> parallelly          1.48.0     2026-06-29 [1] RSPM (R 4.6.0)</span>
-<span id="cb19-103"><a href="#cb19-103" aria-label="103"></a> parameters          0.29.3     2026-09-02 [1] RSPM (R 4.6.0)</span>
+<span id="cb19-103"><a href="#cb19-103" aria-label="103"></a> parameters          0.30.0     2026-10-15 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-104"><a href="#cb19-104" aria-label="104"></a> patchwork         * 1.3.2      2025-08-25 [1] RSPM (R 4.6.0)</span>
-<span id="cb19-105"><a href="#cb19-105" aria-label="105"></a> performance         0.18.2     2026-09-10 [1] RSPM (R 4.6.0)</span>
+<span id="cb19-105"><a href="#cb19-105" aria-label="105"></a> performance         0.19.0     2026-10-18 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-106"><a href="#cb19-106" aria-label="106"></a> pillar              1.11.1     2025-09-17 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-107"><a href="#cb19-107" aria-label="107"></a> pkgconfig           2.0.3      2019-09-22 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-108"><a href="#cb19-108" aria-label="108"></a> png                 0.1-9      2026-03-15 [1] RSPM (R 4.6.0)</span>
@@ -12329,8 +12329,8 @@ height: 0px !important;
 <span id="cb19-145"><a href="#cb19-145" aria-label="145"></a> webshot2            0.1.2      2025-04-23 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-146"><a href="#cb19-146" aria-label="146"></a> websocket           1.4.4      2025-04-10 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-147"><a href="#cb19-147" aria-label="147"></a> withr               3.0.3      2026-06-19 [1] RSPM (R 4.6.0)</span>
-<span id="cb19-148"><a href="#cb19-148" aria-label="148"></a> xfun                0.61       2026-09-16 [1] RSPM (R 4.6.0)</span>
-<span id="cb19-149"><a href="#cb19-149" aria-label="149"></a> XML                 3.99-0.24  2026-08-21 [1] RSPM (R 4.6.0)</span>
+<span id="cb19-148"><a href="#cb19-148" aria-label="148"></a> xfun                0.62       2026-10-16 [1] RSPM (R 4.6.0)</span>
+<span id="cb19-149"><a href="#cb19-149" aria-label="149"></a> XML                 3.99-0.25  2026-09-27 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-150"><a href="#cb19-150" aria-label="150"></a> xml2                1.6.0      2026-06-22 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-151"><a href="#cb19-151" aria-label="151"></a> yaml                2.3.12     2025-12-10 [1] RSPM (R 4.6.0)</span>
 <span id="cb19-152"><a href="#cb19-152" aria-label="152"></a> yaml12              0.2.0      2026-08-25 [1] RSPM (R 4.6.0)</span>

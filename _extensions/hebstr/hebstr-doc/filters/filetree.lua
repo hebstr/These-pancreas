@@ -290,6 +290,23 @@ local function to_patterns(value)
   return split(value)
 end
 
+local function strip_comment(text)
+  local quote = nil
+  for i = 1, #text do
+    local char = text:sub(i, i)
+    if quote then
+      if char == quote then
+        quote = nil
+      end
+    elseif char == '"' or char == "'" then
+      quote = char
+    elseif char == "#" and (i == 1 or text:sub(i - 1, i - 1):match("%s")) then
+      return (text:sub(1, i - 1):gsub("%s+$", ""))
+    end
+  end
+  return text
+end
+
 local function unquote(text)
   text = text:match("^%s*(.-)%s*$")
   local quote = text:sub(1, 1)
@@ -359,11 +376,11 @@ end
 -- Pandoc parses YAML metadata scalars as inline Markdown, which silently mangles
 -- Lua patterns (`__pycache__` becomes `pycache`). Config values are read from the
 -- raw text; only `paths` goes through pandoc.read, where Markdown is intended.
-local function read_raw_config(text)
+local function read_raw_config(text, profile)
   local out, list = {}, nil
   local inside = false
   for line in (text .. "\n"):gmatch("(.-)\n") do
-    if line:match("^filetree%s*:%s*$") then
+    if not inside and line:match("^([%w_-]+)%s*:%s*$") == profile then
       inside = true
     -- Blank and comment lines are YAML formatting: they neither close the block
     -- nor end a sequence, and `pandoc.read` accepts them in the same file.
@@ -373,12 +390,13 @@ local function read_raw_config(text)
     elseif inside then
       local item = line:match("^%s*%-%s*(.+)$")
       if item and list then
-        list[#list + 1] = unquote(item)
+        list[#list + 1] = unquote(strip_comment(item))
       else
         local key, value = line:match("^%s+([^:]+):%s*(.*)$")
         list = nil
         if key and raw_keys[unquote(key)] then
           key = unquote(key)
+          value = strip_comment(value)
           if value ~= "" then
             out[key] = unquote(value)
           elseif list_keys[key] then
@@ -389,27 +407,55 @@ local function read_raw_config(text)
       end
     end
   end
-  return out
+  return out, inside
 end
 
-local function read_sidecar(path)
+local DEFAULT_PROFILE = "default"
+
+local function read_sidecar(path, profile)
   local fh = io.open(path)
   if not fh then
+    if profile ~= DEFAULT_PROFILE then
+      warn("profile '" .. profile .. "' not rendered, sidecar not found: " .. path)
+      return false
+    end
     return nil
   end
   local text = fh:read("a")
   fh:close()
   local ok, doc = pcall(pandoc.read, "---\n" .. text .. "\n---\n", "markdown")
   if not ok then
-    warn("cannot parse " .. path .. ": " .. tostring(doc))
+    local reason = "cannot parse " .. path .. ": " .. tostring(doc)
+    if profile ~= DEFAULT_PROFILE then
+      warn("profile '" .. profile .. "' not rendered, " .. reason)
+      return false
+    end
+    warn(reason)
     return nil
   end
-  if not doc.meta["filetree"] then
-    warn(path .. ": no top-level 'filetree' key, config ignored")
-    return nil
+  local block = doc.meta[profile]
+  if block == nil then
+    local names = {}
+    for name in pairs(doc.meta) do
+      names[#names + 1] = name
+    end
+    table.sort(names)
+    local found = #names > 0 and table.concat(names, ", ") or "none"
+    warn(path .. ": no profile '" .. profile .. "', tree not rendered ; profiles found: " .. found)
+    return false
   end
-  local config = read_raw_config(text)
-  config.paths = doc.meta["filetree"].paths
+  local config, found = read_raw_config(text, profile)
+  local mapping = pandoc.utils.type(block) == "table"
+  if mapping and not found then
+    warn(
+      path
+        .. ": profile '"
+        .. profile
+        .. "' is not written as an indented block, so only its paths are read ; put each key on its own line under the"
+        .. " profile name, unquoted"
+    )
+  end
+  config.paths = mapping and block.paths or nil
   return config
 end
 
@@ -417,13 +463,14 @@ end
 -- null, so an annotation can reach here as something Plain would reject.
 local function to_inlines(key, value)
   local vtype = pandoc.utils.type(value)
+  if (vtype == "Inlines" and #value == 0) or (vtype == "string" and value == "") then
+    warn("paths key '" .. key .. "': annotation is empty, key ignored")
+    return nil
+  end
   if vtype == "Inlines" then
     return value
   end
   if vtype == "string" then
-    if value == "" then
-      return nil
-    end
     return { pandoc.Str(value) }
   end
   warn("paths key '" .. key .. "': annotation is a " .. vtype .. ", not text ; quote the value in the sidecar")
@@ -447,14 +494,26 @@ local function read_annotations(config)
     )
     return out, globs
   end
-  for key, value in pairs(paths) do
-    local inlines = to_inlines(key, value)
+  local keys = {}
+  for key in pairs(paths) do
+    keys[#keys + 1] = key
+  end
+  table.sort(keys)
+
+  local seen = {}
+  for _, key in ipairs(keys) do
+    local inlines = to_inlines(key, paths[key])
     if inlines then
-      key = strip_slash(key)
-      if key:find("*", 1, true) then
-        globs[#globs + 1] = { key = key, pattern = glob_pattern(key), inlines = inlines }
+      local stripped = strip_slash(key)
+      if seen[stripped] then
+        warn("paths key '" .. stripped .. "' is described more than once, keeping the first: " .. key .. " ignored")
       else
-        out[key] = inlines
+        seen[stripped] = true
+        if stripped:find("*", 1, true) then
+          globs[#globs + 1] = { key = stripped, pattern = glob_pattern(stripped), inlines = inlines }
+        else
+          out[stripped] = inlines
+        end
       end
     end
   end
@@ -704,12 +763,17 @@ end
 
 return {
   ["filetree"] = function(args, kwargs, meta)
-    if #args > 0 then
-      local given = {}
-      for _, arg in ipairs(args) do
-        given[#given + 1] = pandoc.utils.stringify(arg)
+    local profile = #args > 0 and pandoc.utils.stringify(args[1]) or DEFAULT_PROFILE
+    if #args > 1 then
+      local extra = {}
+      for i = 2, #args do
+        extra[#extra + 1] = pandoc.utils.stringify(args[i])
       end
-      warn("positional arguments are ignored, use attributes: " .. table.concat(given, " "))
+      warn("only the profile name is read, other positional arguments are ignored: " .. table.concat(extra, " "))
+    end
+    if not profile:match("^[%w_-]+$") then
+      warn("profile name must hold only letters, digits, '_' and '-', tree not rendered: " .. profile)
+      return {}
     end
 
     local unknown = {}
@@ -728,7 +792,16 @@ return {
     if not within_project then
       warn("annotations must be a path inside the project, config ignored: " .. sidecar)
     end
-    local config = (within_project and read_sidecar(in_project(sidecar))) or {}
+    local config = {}
+    if within_project then
+      local read = read_sidecar(in_project(sidecar), profile)
+      if read == false then
+        return {}
+      end
+      config = read or config
+    elseif profile ~= DEFAULT_PROFILE then
+      return {}
+    end
 
     local function opt(name, default)
       return kw(kwargs, name, config[name]) or default

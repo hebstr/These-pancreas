@@ -15,12 +15,3 @@
 - [**`2026-09-19_figures.docx`**](docs/2026-09-19_figures.docx) : liste des figures pour manuscrit
 
 ## Emplacement des fichiers
-
-<div class="filetree">
-
-- docs/
-  - …
-- output/
-  - …
-
-</div>

@@ -24,14 +24,14 @@ hooks = [
 
 [[repos]]
 repo = "https://github.com/posit-dev/air-pre-commit"
-rev = "0.11.0"
+rev = "0.12.0"
 hooks = [
   { id = "air-format", files = '\.(R|r)$', exclude = '^_extensions/' },
 ]
 
 [[repos]]
 repo = "https://github.com/etiennebacher/jarl-pre-commit"
-rev = "0.6.0"
+rev = "0.7.1"
 hooks = [
   { id = "jarl-check", files = '\.(R|r)$', exclude = '^_extensions/' },
 ]
